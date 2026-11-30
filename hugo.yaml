@@ -1,7 +1,9 @@
 baseURL: https://proxophy.github.io/
 locale: de
+languageCode: "de"
 title: proxophy
 theme: hugo-PaperMod
+enableRobotsTXT: true
 caches:
   images:
     dir: :cacheDir/images
@@ -22,7 +24,7 @@ params:
   description: "Perfect Matches für AYTO."
   analytics:
     google:
-      SiteVerificationTag: "FFVOui1EI8zatidEL2-I92bCjPR0lCBhdr9OqR4bIGs"
+      SiteVerificationTag: "3E6eJyZK6Az3GJbubXG_rFXpnVfs38ukLaRqYPnLv6g"
 
   assets:
     favicon: "favicon.ico"

@@ -2,7 +2,11 @@
    Tables on the season page (nights + match boxes)
    ============================================================ */
 .ayto-table-wrap {
-  overflow-x: auto;
+  width: min(96vw, 1010px);
+  /* as wide as needed, but never wider than the screen */
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 .ayto-table {
@@ -30,9 +34,7 @@
 .ayto-table tbody tr:hover {
   background: var(--border);
 }
-.ayto-table tbody tr:hover {
-  background: var(--border);
-}
+
 
 /* first column (night / week number) and last column (lights / result) */
 .ayto-table th:first-child,
@@ -42,10 +44,17 @@
   text-align: center;
   font-weight: 600;
 }
+
+#solution-table td {
+  text-align: center;
+  font-weight: inherit;
+}
+
 .ayto-table th:first-child,
 .ayto-table td:first-child {
   border-right: 2px solid var(--border);
 }
+
 .ayto-table th:last-child,
 .ayto-table td:last-child {
   border-left: 2px solid var(--border);
@@ -63,24 +72,41 @@
   color: #fff;
   font-weight: 600;
 }
+
+.ayto-table tbody tr.matchboxpair:hover,
+.ayto-table tbody tr:hover td.matchboxpair {
+  background: color-mix(in srgb, var(--match) 85%, white);
+}
+
 /* rows that belong to weeks after the one selected on the slider */
 .ayto-table tr.future {
   opacity: 0.35;
 }
 
 .ayto-table-wrap caption {
-    caption-side: bottom;
-    margin-top: 10px;
-    font-size: 0.85rem;
+  caption-side: bottom;
+  margin-top: 10px;
+  font-size: 0.85rem;
+}
+
+.ayto-table tfoot td {
+  border-top: 2px solid var(--secondary);
+  font-weight: 600;
+}
+
+.ayto-table tfoot td:not(:first-child):not(:last-child) {
+  background: color-mix(in srgb, var(--match) 12%, transparent);
 }
 
 /* match box result symbols */
 .matchbox {
   font-size: 1.1rem;
 }
+
 .matchbox.perfect {
   color: var(--main-pink);
 }
+
 .matchbox.none {
   color: var(--secondary);
   opacity: 0.55;

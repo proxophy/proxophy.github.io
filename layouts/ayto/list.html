@@ -8,12 +8,12 @@
     {{ range .Pages }}
       <article class="post-entry">
         <header class="entry-header">
-          <h3>{{ .Title }}</h3>
+          <h3>{{ .LinkTitle }}</h3>
         </header>
         {{ with .Description }}
           <div class="entry-content"><p>{{ . }}</p></div>
         {{ end }}
-        <a class="entry-link" aria-label="{{ .Title | plainify }}" href="{{ .RelPermalink }}"></a>
+        <a class="entry-link" aria-label="{{ .LinkTitle | plainify }}" href="{{ .RelPermalink }}"></a>
       </article>
     {{ end }}
   </div>

@@ -3,11 +3,7 @@
 <article>
     <header class="page-header">
         <h1>
-            {{ if eq .Params.custom_title_enabled true }}
-            {{ .Params.custom_title_value }}
-            {{ else }}
             {{ .Title }}
-            {{ end }}
         </h1>
     </header>
 
@@ -39,6 +35,11 @@
         <h2 class="ayto-heading">Match Boxes</h2>
         <div class="ayto-table-wrap" id="matchbox-table" data-src="{{ printf "%s/matchboxes.csv" $base| relURL }}">
         </div>
+
+        <!-- <h2 class="ayto-heading">Perfect Matches</h2>
+        <div class="ayto-table-wrap" id="solution-table" data-src="{{ printf "%s/solution.csv" $base| relURL }}",
+         data-matchboxes="{{ printf "%s/matchboxes.csv" $base | relURL }}">
+        </div> -->
 
 
         {{ with resources.Get "ts/ayto.ts" }}

@@ -1,5 +1,6 @@
 ---
 title: "Staffel 1 (2020)"
+linkTitle: "Staffel 1 (2020)"
 weight: 1
 show: "AYTO"
 ---

@@ -2,6 +2,7 @@ import Plotly from "plotly.js-dist-min";
 import { colorscales, isDark, syncThemeColors } from "./colors";
 import { renderNights } from "./nights";
 import { renderMatchBoxes } from "./matchboxes";
+import { renderSolution } from "./solution";
 
 type SplitTable = { columns: string[]; index: string[]; data: number[][] };
 type Episode = { num_sols: number; probs: SplitTable };
@@ -127,6 +128,7 @@ async function main(): Promise<void> {
     loadSeason(probsPlot.dataset.src!),
     safely(document.getElementById("nights-table"), renderNights),
     safely(document.getElementById("matchbox-table"), renderMatchBoxes),
+    safely(document.getElementById("solution-table"), renderSolution),
   ]);
 
   // slider: weeks are consecutive, so min/max are enough
