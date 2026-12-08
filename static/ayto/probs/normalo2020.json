@@ -3,7 +3,7 @@
  "season": "normalo2020",
  "episodes": {
   "1": {
-   "input_hash": "54a4df1c8307b2c5",
+   "input_hash": "465beebd4689a45c",
    "num_sols": 12014640,
    "probs": {
     "index": [
@@ -166,7 +166,7 @@
    }
   },
   "2": {
-   "input_hash": "fbd1a915b515dfbf",
+   "input_hash": "83e31164e7a34eac",
    "num_sols": 2029330,
    "probs": {
     "index": [
@@ -329,7 +329,7 @@
    }
   },
   "3": {
-   "input_hash": "59565388f2e2b44d",
+   "input_hash": "1fdf0d515b1b34b4",
    "num_sols": 150138,
    "probs": {
     "index": [
@@ -492,7 +492,7 @@
    }
   },
   "4": {
-   "input_hash": "dbe36a03a5018dca",
+   "input_hash": "7ccbac0e3bfcc75b",
    "num_sols": 13568,
    "probs": {
     "index": [
@@ -655,7 +655,7 @@
    }
   },
   "5": {
-   "input_hash": "bc5035e1e19f3281",
+   "input_hash": "d998bf247a782087",
    "num_sols": 1152,
    "probs": {
     "index": [
@@ -818,7 +818,7 @@
    }
   },
   "6": {
-   "input_hash": "7a393fb62dc1896d",
+   "input_hash": "04d53efeb921c406",
    "num_sols": 75,
    "probs": {
     "index": [
@@ -981,7 +981,7 @@
    }
   },
   "7": {
-   "input_hash": "8676a1ff364f13e0",
+   "input_hash": "ff0365164c39f843",
    "num_sols": 15,
    "probs": {
     "index": [
@@ -1144,7 +1144,7 @@
    }
   },
   "8": {
-   "input_hash": "761e69d4392a7226",
+   "input_hash": "eceadb390b04849d",
    "num_sols": 1,
    "probs": {
     "index": [
@@ -1307,7 +1307,7 @@
    }
   },
   "9": {
-   "input_hash": "2e596caae2868251",
+   "input_hash": "21019dd50a2bb3a2",
    "num_sols": 1,
    "probs": {
     "index": [
@@ -1470,7 +1470,7 @@
    }
   },
   "10": {
-   "input_hash": "1e09cd7bd429b6bc",
+   "input_hash": "bc245b5d5f3310b7",
    "num_sols": 1,
    "probs": {
     "index": [

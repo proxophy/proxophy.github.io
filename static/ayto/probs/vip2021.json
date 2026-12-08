@@ -3,7 +3,7 @@
  "season": "vip2021",
  "episodes": {
   "1": {
-   "input_hash": "9b4b8b4f91a9372d",
+   "input_hash": "c6ac87ca9cc1861a",
    "num_sols": 2051760,
    "probs": {
     "index": [
@@ -166,7 +166,7 @@
    }
   },
   "2": {
-   "input_hash": "690cd15a3923d842",
+   "input_hash": "8da1a017df255c42",
    "num_sols": 139041,
    "probs": {
     "index": [
@@ -329,7 +329,7 @@
    }
   },
   "3": {
-   "input_hash": "88709d806cefa3aa",
+   "input_hash": "484f95a1ca0eb81c",
    "num_sols": 49698,
    "probs": {
     "index": [
@@ -492,7 +492,7 @@
    }
   },
   "4": {
-   "input_hash": "0fb77f1ea68ee885",
+   "input_hash": "8b7d09570c137ecf",
    "num_sols": 7703,
    "probs": {
     "index": [
@@ -655,7 +655,7 @@
    }
   },
   "5": {
-   "input_hash": "750208634291f57d",
+   "input_hash": "13fc5fce5ef17d8f",
    "num_sols": 1552,
    "probs": {
     "index": [
@@ -818,7 +818,7 @@
    }
   },
   "6": {
-   "input_hash": "2f9a9719f8f7de19",
+   "input_hash": "51ba0bb4bd951bc5",
    "num_sols": 522,
    "probs": {
     "index": [
@@ -981,7 +981,7 @@
    }
   },
   "7": {
-   "input_hash": "dbc0db7854ffee08",
+   "input_hash": "c1afe3c64f1c527d",
    "num_sols": 53,
    "probs": {
     "index": [
@@ -1144,7 +1144,7 @@
    }
   },
   "8": {
-   "input_hash": "9d2434b648fab218",
+   "input_hash": "53b03e63b7af3187",
    "num_sols": 29,
    "probs": {
     "index": [
@@ -1307,7 +1307,7 @@
    }
   },
   "9": {
-   "input_hash": "361c1dc4c2b83241",
+   "input_hash": "788c6c579fd10bf3",
    "num_sols": 8,
    "probs": {
     "index": [
@@ -1470,7 +1470,7 @@
    }
   },
   "10": {
-   "input_hash": "59476823580f3dd6",
+   "input_hash": "6655d87d34f9e685",
    "num_sols": 1,
    "probs": {
     "index": [

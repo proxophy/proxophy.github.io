@@ -3,7 +3,7 @@
  "season": "vip2026",
  "episodes": {
   "1": {
-   "input_hash": "721692853e979202",
+   "input_hash": "5f432a0a97faa354",
    "num_sols": 92785428,
    "probs": {
     "index": [
@@ -180,7 +180,7 @@
    }
   },
   "2": {
-   "input_hash": "5024aabb36a36636",
+   "input_hash": "e90a3894b4f4ba9a",
    "num_sols": 8925705,
    "probs": {
     "index": [
@@ -357,7 +357,7 @@
    }
   },
   "3": {
-   "input_hash": "36d9f9a2a2da4fa6",
+   "input_hash": "951dc7ffe0bbca5e",
    "num_sols": 15111,
    "probs": {
     "index": [
@@ -534,7 +534,7 @@
    }
   },
   "4": {
-   "input_hash": "e0ee737e792801b4",
+   "input_hash": "2ef98b25d98c17ce",
    "num_sols": 225,
    "probs": {
     "index": [
@@ -711,7 +711,7 @@
    }
   },
   "5": {
-   "input_hash": "03aaffd294020d64",
+   "input_hash": "ae23e5945b5564d2",
    "num_sols": 50,
    "probs": {
     "index": [
@@ -888,7 +888,7 @@
    }
   },
   "6": {
-   "input_hash": "5a65bdeb00a39d55",
+   "input_hash": "f24402107e1d5186",
    "num_sols": 11,
    "probs": {
     "index": [
@@ -1065,7 +1065,7 @@
    }
   },
   "7": {
-   "input_hash": "ec98a704d2ca67a2",
+   "input_hash": "9a50c39fb1c5c6b7",
    "num_sols": 1,
    "probs": {
     "index": [
@@ -1242,7 +1242,7 @@
    }
   },
   "8": {
-   "input_hash": "e185a0f6c5f6ac24",
+   "input_hash": "c0dbd968c8d9f04a",
    "num_sols": 1,
    "probs": {
     "index": [
@@ -1419,7 +1419,7 @@
    }
   },
   "9": {
-   "input_hash": "d04a3f2457cfc295",
+   "input_hash": "cefaa83f6f7df18a",
    "num_sols": 1,
    "probs": {
     "index": [
@@ -1596,7 +1596,7 @@
    }
   },
   "10": {
-   "input_hash": "1b0092a6964e3c13",
+   "input_hash": "ea56bbc66101741e",
    "num_sols": 1,
    "probs": {
     "index": [
