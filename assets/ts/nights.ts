@@ -61,7 +61,7 @@ export async function renderNights(el: HTMLElement): Promise<void> {
         td.classList.add("matchboxpair");
       }
       if (!isLights && pairs.has(key)) td.classList.add("pair");
-
+      if (isLights && value == "sold") td.textContent = "€";
     });
   });
 

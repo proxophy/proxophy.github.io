@@ -27,7 +27,7 @@ export async function renderMatchBoxes(el: HTMLElement): Promise<void> {
 
     }
     const caption = table.createCaption();
-    caption.innerHTML = "Ein <sup>⁎</sup> bedeutet, dass die Match Box schon am Ende der Folge  aufgelöst wurde ";
+    caption.innerHTML = "Ein <sup>⁎</sup> bedeutet, dass die Match Box schon am Ende der Folge  aufgelöst wurde, ein € steht für eine verkaufte Match Box.";
 
     el.replaceChildren(table);
 }
