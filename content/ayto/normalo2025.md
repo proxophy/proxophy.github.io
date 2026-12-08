@@ -1,6 +1,6 @@
 ---
 title: "Staffel 6 (2025)"
-weight: 1
+weight: 10
 show: "AYTO"
 ---
 

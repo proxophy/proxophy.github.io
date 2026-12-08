@@ -1,6 +1,6 @@
 ---
 title: "Staffel 7 (2026)"
-weight: 1
+weight: 10
 show: "AYTO"
 ---
 

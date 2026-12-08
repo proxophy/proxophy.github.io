@@ -178,3 +178,14 @@
   background: var(--main-pink);
   opacity: 1;
 }
+
+body.list main.main {
+  display: flex;
+  flex-direction: column;
+}
+
+body.list main.main > .first-entry {
+  order: -1;
+  min-height: 0 !important;
+  margin: 0 0 1rem !important;
+}

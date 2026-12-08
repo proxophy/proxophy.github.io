@@ -1,7 +1,10 @@
 ---
-title: "Are You The One Deutschland: Berechnung von Perfect Matches | AYTO"
+title: "Are You The One  (AYTO) Deutschland: Berechnung von Perfect Matches "
 description: "Perfect-Match-Rechner für Are You The One und Realitystars in Love: Wahrscheinlichkeit jedes Paares und Anzahl möglicher Lösungen nach jeder Matching Night."
 keywords: ["AYTO", "Are You The One", "perfect match", "RTL", "RTL+", "Lösung", "Wahrscheinlichkeiten", "Berechnung"]
+cascade:
+  params:
+    hiddenInHomeList: true
 ---
 Perfect Matches Berechnungen für die RTL-Shows *Are You The One* und *Are You The One - Realitystars in Love*.
 

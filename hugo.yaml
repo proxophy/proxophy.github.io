@@ -11,7 +11,6 @@ caches:
 params:
   homeInfoParams:
     Title: Isa's blog
-    Content: Blog for whatever I want to write about
 
   socialIcons: # optional
     - name: "github"
