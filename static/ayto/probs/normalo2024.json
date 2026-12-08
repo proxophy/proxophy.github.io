@@ -3,7 +3,7 @@
  "season": "normalo2024",
  "episodes": {
   "1": {
-   "input_hash": "3d011307f85bd03e",
+   "input_hash": "82ac21c339e1f73b",
    "num_sols": 33752266,
    "probs": {
     "index": [
@@ -177,7 +177,7 @@
    }
   },
   "2": {
-   "input_hash": "e22ab984bddbf2bb",
+   "input_hash": "9da75bcfc8cfa860",
    "num_sols": 6755599,
    "probs": {
     "index": [
@@ -351,7 +351,7 @@
    }
   },
   "3": {
-   "input_hash": "e9d2afb17ecbe4c6",
+   "input_hash": "0c5978fe02236fed",
    "num_sols": 83141,
    "probs": {
     "index": [
@@ -525,7 +525,7 @@
    }
   },
   "4": {
-   "input_hash": "5e0b19ede727643c",
+   "input_hash": "8c94dda9111fcc94",
    "num_sols": 2456,
    "probs": {
     "index": [
@@ -699,7 +699,7 @@
    }
   },
   "5": {
-   "input_hash": "45699cf6d67e7135",
+   "input_hash": "76df4a6bf7fd1d93",
    "num_sols": 115,
    "probs": {
     "index": [
@@ -873,7 +873,7 @@
    }
   },
   "6": {
-   "input_hash": "e4bced64bf74be01",
+   "input_hash": "2b3a38879fef21b6",
    "num_sols": 19,
    "probs": {
     "index": [
@@ -1047,7 +1047,7 @@
    }
   },
   "7": {
-   "input_hash": "b7cc9cebb73155d4",
+   "input_hash": "831babe1189bb10a",
    "num_sols": 3,
    "probs": {
     "index": [
@@ -1221,7 +1221,7 @@
    }
   },
   "8": {
-   "input_hash": "f7c864cbbb9f5282",
+   "input_hash": "2a0d271cb557c073",
    "num_sols": 3,
    "probs": {
     "index": [
@@ -1395,7 +1395,7 @@
    }
   },
   "9": {
-   "input_hash": "328825571b10849b",
+   "input_hash": "42cc5bc285de06e9",
    "num_sols": 3,
    "probs": {
     "index": [
@@ -1569,7 +1569,7 @@
    }
   },
   "10": {
-   "input_hash": "00736cb0eea07f0b",
+   "input_hash": "3c51c63777c0f40c",
    "num_sols": 2,
    "probs": {
     "index": [

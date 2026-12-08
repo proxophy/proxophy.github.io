@@ -3,7 +3,7 @@
  "season": "vip2022",
  "episodes": {
   "1": {
-   "input_hash": "b5d85144cd9914d2",
+   "input_hash": "95ac2d93c2376eda",
    "num_sols": 2051760,
    "probs": {
     "index": [
@@ -166,7 +166,7 @@
    }
   },
   "2": {
-   "input_hash": "a615219cc59bf822",
+   "input_hash": "f0b1b8706bd027f7",
    "num_sols": 345950,
    "probs": {
     "index": [
@@ -329,7 +329,7 @@
    }
   },
   "3": {
-   "input_hash": "78caf1f2690cfb5c",
+   "input_hash": "c385dad0d6ef084b",
    "num_sols": 35860,
    "probs": {
     "index": [
@@ -492,7 +492,7 @@
    }
   },
   "4": {
-   "input_hash": "46e4851fcf13d22c",
+   "input_hash": "69da80a975305715",
    "num_sols": 2700,
    "probs": {
     "index": [
@@ -655,7 +655,7 @@
    }
   },
   "5": {
-   "input_hash": "40efa6d6ec7ad845",
+   "input_hash": "d00358a9a6903abe",
    "num_sols": 806,
    "probs": {
     "index": [
@@ -818,7 +818,7 @@
    }
   },
   "6": {
-   "input_hash": "8aafea6d7666e5ed",
+   "input_hash": "7185a36ec60b5ad4",
    "num_sols": 175,
    "probs": {
     "index": [
@@ -981,7 +981,7 @@
    }
   },
   "7": {
-   "input_hash": "472991a59a91d9d9",
+   "input_hash": "326ff26047913b99",
    "num_sols": 116,
    "probs": {
     "index": [
@@ -1144,7 +1144,7 @@
    }
   },
   "8": {
-   "input_hash": "74623ef4b5c0b917",
+   "input_hash": "803f46f93095d3b8",
    "num_sols": 1,
    "probs": {
     "index": [
@@ -1307,7 +1307,7 @@
    }
   },
   "9": {
-   "input_hash": "0325135712370289",
+   "input_hash": "5c5dbcacf528509b",
    "num_sols": 1,
    "probs": {
     "index": [
@@ -1470,7 +1470,7 @@
    }
   },
   "10": {
-   "input_hash": "4d793b931526482c",
+   "input_hash": "88f57dcb25e5577e",
    "num_sols": 1,
    "probs": {
     "index": [
