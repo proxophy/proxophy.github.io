@@ -8,6 +8,26 @@ caches:
   images:
     dir: :cacheDir/images
 
+markup:
+  goldmark:
+    renderHooks:
+      link:
+        useEmbedded: fallback
+    extensions:
+    passthrough:
+      delimiters:
+        block:
+        - - '\['
+          - '\]'
+        - - $$
+          - $$
+        inline:
+        - - '\('
+          - '\)'
+        - - $
+          - $
+      enable: true
+
 params:
   homeInfoParams:
     Title: Isa's blog
@@ -33,6 +53,8 @@ params:
 
    
   enableRobotsTXT: true
+  
+  math: true
 
 menu:
   main:
